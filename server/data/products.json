@@ -1,0 +1,45 @@
+[
+    {
+        "id": "8f4a6886-c1b5-460b-b082-4b835748fab7",
+        "title": "kivi",
+        "price": "123$"
+    },
+    {
+        "id": "fd6067c3-1c3d-43c7-97c0-a16ac809f59e",
+        "title": "kivi",
+        "price": "123$",
+        "ownerId": "b3932e9c-f8e0-4c9e-a9b0-73527b1e0cb6"
+    },
+    {
+        "id": "18af8ce8-28b1-4085-9ebf-4d6aeb2e63a3",
+        "title": "ananas",
+        "price": "123$",
+        "ownerId": "62d63bb8-4302-422c-a01a-af35d86b210a"
+    },
+    {
+        "id": "26fa655a-963d-4615-86f7-af33d2d273d0",
+        "title": "ananas",
+        "price": "123$",
+        "ownerId": "62d63bb8-4302-422c-a01a-af35d86b210a"
+    },
+    {
+        "id": "10d42415-e2b4-43c7-9b8c-9ab474896884",
+        "title": "olma",
+        "price": "12"
+    },
+    {
+        "id": "ce14a0fd-96ff-427c-ac0e-afd2beff224a",
+        "title": "olma",
+        "price": "12"
+    },
+    {
+        "id": "b6a10a4d-b591-41d5-a99c-0f55c15ff063",
+        "title": "olma",
+        "price": "12"
+    },
+    {
+        "id": "6a9e1b9e-7e07-47f9-9023-916f646a8fa2",
+        "title": "olma",
+        "price": "12"
+    }
+]
